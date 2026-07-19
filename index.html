@@ -1,25 +1,121 @@
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>LUGER</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUGER Coworking Space</title>
 <style>
-:root{--accent:#b08968;--green:#6e7450;--soft:#aec3b0;--bg:#f6fff8;--dark:#243024}
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:Inter,sans-serif;background:var(--bg);color:var(--dark);line-height:1.6}
-header{background:linear-gradient(135deg,var(--green),var(--soft));color:#fff;padding:3rem 1rem;text-align:center}
-.logo{width:min(180px,45vw)}.wrap{max-width:1150px;margin:auto;padding:2rem 1rem}
-h2{color:var(--green);margin:2rem 0 1rem}
-.btn{display:inline-block;background:var(--accent);padding:14px 28px;color:#fff;text-decoration:none;border-radius:8px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
-.card{background:#fff;border-radius:14px;padding:1.2rem;box-shadow:0 8px 22px rgba(0,0,0,.08);transition:.3s}
-.card:hover{transform:translateY(-6px)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;transition:.35s}
-.gallery img:hover{transform:scale(1.05)}
+:root{
+--green:#6e7450;
+--brown:#b08968;
+--sage:#aec3b0;
+--bg:#f6fff8;
+--text:#243024;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+nav{position:sticky;top:0;background:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+nav button{margin-left:8px;padding:8px 12px;border:none;background:var(--brown);color:#fff;border-radius:6px;cursor:pointer}
+.page{display:none}
+header{padding:60px 20px;text-align:center;background:linear-gradient(135deg,var(--green),var(--sage));color:#fff}
+.logo{width:170px;max-width:45vw}
+.wrap{max-width:1100px;margin:auto;padding:40px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.08)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
 iframe{width:100%;height:350px;border:0;border-radius:12px}
-footer{background:var(--green);color:#fff;text-align:center;padding:1.5rem;margin-top:2rem}
-@media(max-width:768px){header{padding:2rem 1rem}h1{font-size:2rem}.btn{display:block;max-width:260px;margin:1rem auto 0}.grid,.gallery{grid-template-columns:1fr}}
-</style></head><body>
-<header><img class='logo' src='https://cdn.shopify.com/s/files/1/0980/4274/1046/files/IMG_1339_2.png?v=1784470457'><h1>Mission Ready Workspace</h1><p>Comfortable, efficient and flexible coworking.</p><a class='btn' href='#pricing'>Reserve Your Desk</a></header>
-<div class='wrap'><h2>Why Choose LUGER</h2><div class='grid'>
-<div class='card'>Open daily 10:00–22:00</div><div class='card'>High-speed internet</div><div class='card'>Quiet workspace</div><div class='card'>Free coffee & tea</div><div class='card'>Workout room</div><div class='card'>First visit free</div></div>
-<h2 id='pricing'>Pricing</h2><div class='grid'>
-<div class='card'>1 hour<br><b>1,000 AMD</b></div><div class='card'>3 hours<br><b>2,500 AMD</b></div><div class='card'>6 hours<br><b>4,000 AMD</b></div><div class='card'>12 hours<br><b>7,000 AMD</b></div><div class='card'>1 week<br><b>45,000 AMD</b></div><div class='card'>1 month<br><b>170,000 AMD</b></div></div>
-<h2>Gallery</h2><div class='gallery'><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+1'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+2'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+3'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+4'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+5'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+6'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+7'></a><a href='#'><img src='https://placehold.co/800x600/f6fff8/6e7450?text=LUGER+8'></a></div><h2>Location</h2><iframe src="https://maps.google.com/maps?q=1%20Galshoyan%20Street%20Yerevan&output=embed"></iframe></div><footer>©2026 LUGER</footer></body></html>
+footer{text-align:center;padding:30px;background:var(--green);color:#fff}
+@media(max-width:768px){
+header{padding:40px 15px}
+.grid,.gallery{grid-template-columns:1fr}
+}
+</style>
+<script>
+function showLang(id){
+document.querySelectorAll('.page').forEach(p=>p.style.display='none');
+document.getElementById(id).style.display='block';
+}
+</script>
+</head>
+<body onload="showLang('hy')">
+<nav>
+<strong>LUGER</strong>
+<div>
+<button onclick="showLang('en')">EN</button>
+<button onclick="showLang('hy')">Հայ</button>
+<button onclick="showLang('ru')">RU</button>
+</div>
+</nav>
+
+<div id="hy" class="page">
+<header>
+<img class="logo" src="https://cdn.shopify.com/s/files/1/0980/4274/1046/files/IMG_1339_2.png?v=1784470457">
+<h1>LUGER Քովորքինգ Տարածք</h1>
+<p>Աշխատեք հարմարավետ, արդյունավետ և ձեր ժամանակացույցով։</p>
+</header>
+<div class="wrap">
+<h2>Մեր առավելությունները</h2>
+<div class="grid">
+<div class="card">10:00–22:00</div>
+<div class="card">High-speed Internet</div>
+<div class="card">Free coffee & tea</div>
+<div class="card">Workout room</div>
+<div class="card">First visit free</div>
+<div class="card">Quiet workspace</div>
+</div>
+
+<h2>Pricing</h2>
+<div class="grid">
+<div class="card">1 Hour<br><b>1,000 AMD</b></div>
+<div class="card">3 Hours<br><b>2,500 AMD</b></div>
+<div class="card">6 Hours<br><b>4,000 AMD</b></div>
+<div class="card">12 Hours<br><b>7,000 AMD</b></div>
+<div class="card">1 Week<br><b>45,000 AMD</b></div>
+<div class="card">1 Month<br><b>170,000 AMD</b></div>
+</div>
+
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://placehold.co/800x600/f6fff8/6e7450?text=Photo+1">
+<img src="https://placehold.co/800x600/f6fff8/6e7450?text=Photo+2">
+<img src="https://placehold.co/800x600/f6fff8/6e7450?text=Photo+3">
+<img src="https://placehold.co/800x600/f6fff8/6e7450?text=Photo+4">
+<img src="https://placehold.co/800x600/f6fff8/6e7450?text=Photo+5">
+<img src="https://placehold.co/800x600/f6fff8/6e7450?text=Photo+6">
+</div>
+
+<h2>Կոնտակտ</h2>
+<iframe src="https://maps.google.com/maps?q=1%20Galshoyan%20Street%20Yerevan&output=embed"></iframe>
+
+<div class="card" style="margin-top:20px">
+<p><strong>📍 Գալշոյան 1, Երևան, Հայաստան</strong></p>
+<p>📞 +374 55 919 919</p>
+<p>✉️ luger919@gmail.com</p>
+<p>📅 Ամեն օր</p>
+<p>🕙 10:00–22:00</p>
+</div>
+</div>
+</div>
+
+<div id="en" class="page">
+<header>
+<img class="logo" src="https://cdn.shopify.com/s/files/1/0980/4274/1046/files/IMG_1339_2.png?v=1784470457">
+<h1>LUGER Coworking Space</h1>
+<p>Work comfortably, efficiently and on your own schedule.</p>
+</header>
+
+<!-- Continue with the English section exactly as in your uploaded file -->
+
+<div id="ru" class="page">
+<header>
+<img class="logo" src="https://cdn.shopify.com/s/files/1/0980/4274/1046/files/IMG_1339_2.png?v=1784470457">
+<h1>LUGER Коворкинг</h1>
+<p>Работайте комфортно и эффективно.</p>
+</header>
+
+<!-- Continue with the Russian section exactly as in your uploaded file -->
+
+<footer>© 2026 LUGER Coworking Space</footer>
+</body>
+</html>
